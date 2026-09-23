@@ -85,10 +85,8 @@ const PL=[[1.149533,103.738583],[1.195767,103.6761],[1.2151,103.6012],[1.2641,10
 const lA=[[1.265,103.861233],[1.250617,103.862783],[1.244667,103.86965],[1.244667,103.877983],[1.221317,103.863017],[1.212367,103.8672]],lB=[[1.2908,104.08675],[1.31305,104.07095],[1.333267,104.051],[1.3386,104.024983],[1.333267,104.044883]],lD=[[1.3386,104.024983],[1.333267,104.044883],[1.333267,104.051],[1.31305,104.07095],[1.2908,104.08675],[1.29645,104.1192],[1.3466,104.083533],[1.357433,104.077967]];
 
 const map=L.map('map').setView([1.25,103.85],10);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png',
-  {attribution:'&copy; OSM &copy; CARTO',subdomains:'abcd',maxZoom:19}).addTo(map);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png',
-  {subdomains:'abcd',maxZoom:19,pane:'shadowPane'}).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+  {attribution:'&copy; OpenStreetMap contributors',maxZoom:19}).addTo(map);
 
 const lyrA=L.polygon(aA,{color:'#d04010',weight:2,fillColor:'#d04010',fillOpacity:0.30}).bindTooltip('<b>Pilot District A</b>',{sticky:true});
 const lyrB=L.polygon(aB,{color:'#2a7a3a',weight:2,fillColor:'#2a7a3a',fillOpacity:0.30}).bindTooltip('<b>Pilot District B</b>',{sticky:true});
